@@ -26,7 +26,7 @@ Dans quelle mesure les dépenses de santé par habitant et le niveau d'éducatio
 | `mmr` | Ratio de mortalité maternelle pour 100 000 naissances vivantes | Banque mondiale – WDI |
 | `educ_fem` | Années moyennes de scolarisation des femmes de 25 ans et plus | Global Data Lab |
 
-La variable `educ_fem` comporte des valeurs manquantes, notamment pour le Togo et pour le Niger sur 2013–2023. Les conditions de redistribution des données tierces doivent être vérifiées avant leur diffusion. La licence MIT couvre le code, pas automatiquement les données.
+La base du panel est publiée dans `data/Data.csv` (152 observations). `educ_fem` comporte des valeurs manquantes, notamment pour le Togo et pour le Niger sur 2013–2023. Les conditions de redistribution des données tierces doivent être vérifiées avant leur diffusion. La licence MIT couvre le code, pas automatiquement les données.
 
 ## Modèle économétrique
 
@@ -58,16 +58,16 @@ Les dépenses de santé ne sont pas statistiquement significatives dans la spéc
 ├── data/          # Données et documentation
 ├── stata/         # Scripts Stata
 ├── python/        # Scripts Python
-├── results/       # Résultats et graphiques
-├── docs/          # Rapports et mémoire
-├── portfolio/     # Présentation du projet
+├── results/       # Résultats numériques (results.json) et documentation
+├── docs/          # Synthèses documentaires
+├── portfolio/     # Portfolio web
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
-## Reproduction
+## Ressources publiées\n\n- [Données du panel (CSV)](data/Data.csv)\n- [Résultats numériques (JSON)](results/results.json)\n- [Synthèse des résultats](results/README.md)\n- [Portfolio web](portfolio/index.html)\n- [Rapport — synthèse Markdown](docs/Rapport_mortalite_maternelle_UEMOA_resume.md)\n- [Notice du mémoire](docs/Memoire_mortalite_maternelle_UEMOA_notice.md)\n\nLes fichiers Word originaux et certaines figures raster n'ont pas encore été transférés. Les synthèses Markdown ne remplacent pas les documents Word complets.\n\n## Reproduction
 
 Cloner le dépôt :
 
